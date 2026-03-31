@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #020617;
+  color: #f8fafc;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+/* Prose dark — more readable */
+.prose-dark h1, .prose-dark h2, .prose-dark h3 {
+  color: #e2e8f0;
+  font-weight: 600;
+}
+.prose-dark h2 { font-size: 1.1rem; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+.prose-dark h3 { font-size: 0.95rem; margin-top: 1.25rem; margin-bottom: 0.4rem; }
+.prose-dark p, .prose-dark li { color: #cbd5e1; line-height: 1.7; }
+.prose-dark strong { color: #f1f5f9; }
+.prose-dark a { color: #a78bfa; text-decoration: underline; text-underline-offset: 2px; }
+.prose-dark code {
+  color: #e2e8f0;
+  background: rgba(139, 92, 246, 0.12);
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 0.85em;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+}
+.prose-dark blockquote {
+  border-left: 3px solid rgba(139, 92, 246, 0.3);
+  color: #94a3b8;
+  padding-left: 1rem;
+  margin-left: 0;
+}
+.prose-dark ol, .prose-dark ul {
+  padding-left: 1.25rem;
+}
+.prose-dark li::marker {
+  color: #7c3aed;
+}
